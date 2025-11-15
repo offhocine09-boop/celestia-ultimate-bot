@@ -1,0 +1,121 @@
+{
+  "guilds": {
+    "1436586075526266963": {
+      "prefix": [
+        "-",
+        "!",
+        "?"
+      ],
+      "language": "ar",
+      "modules": {
+        "music": true,
+        "moderation": true,
+        "economy": true,
+        "games": true,
+        "tickets": true,
+        "ai": true,
+        "social": true
+      },
+      "settings": {
+        "welcome": {
+          "enabled": false,
+          "channel": null,
+          "message": "🎉 أهلًا وسهلًا {user} في {server}!"
+        },
+        "goodbye": {
+          "enabled": false,
+          "channel": null,
+          "message": "👋 غادر {user} السيرفر!"
+        },
+        "logs": {
+          "enabled": false,
+          "channel": null
+        },
+        "autoRole": {
+          "enabled": false,
+          "roles": []
+        }
+      },
+      "music": {
+        "defaultVolume": 50,
+        "maxQueue": 100,
+        "djRole": null,
+        "twentyFourSeven": false
+      },
+      "moderation": {
+        "modRole": null,
+        "adminRole": null,
+        "muteRole": null,
+        "autoMod": {
+          "spam": true,
+          "links": false,
+          "invites": false,
+          "badWords": [],
+          "maxWarnings": 3
+        }
+      }
+    }
+  },
+  "users": {
+    "1013978397694771240": {
+      "balance": 241,
+      "bank": 0,
+      "level": 1,
+      "xp": 0,
+      "reputation": 1,
+      "inventory": [
+        "🦐 جمبري"
+      ],
+      "badges": [],
+      "cooldowns": {
+        "rep": 1763146727396,
+        "crime": 1763147339949,
+        "fish": 1763147542368
+      },
+      "stats": {
+        "commands": 0,
+        "messages": 0,
+        "voiceTime": 0,
+        "gamesWon": 0
+      },
+      "profile": {
+        "bio": "لا يوجد وصف",
+        "background": "default",
+        "color": "#0099FF",
+        "marriedTo": null,
+        "friends": []
+      }
+    },
+    "644870829406027788": {
+      "balance": 100,
+      "bank": 0,
+      "level": 1,
+      "xp": 0,
+      "reputation": 1,
+      "inventory": [],
+      "badges": [],
+      "cooldowns": {
+        "rep": 1763146727873
+      },
+      "stats": {
+        "commands": 0,
+        "messages": 0,
+        "voiceTime": 0,
+        "gamesWon": 0
+      },
+      "profile": {
+        "bio": "لا يوجد وصف",
+        "background": "default",
+        "color": "#0099FF",
+        "marriedTo": null,
+        "friends": []
+      }
+    }
+  },
+  "economy": {},
+  "music": {},
+  "moderation": {},
+  "games": {},
+  "social": {},
+  "ai": {}
+}
